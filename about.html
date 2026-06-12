@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - My Website</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f6;
+            color: #111827;
+            line-height: 1.6;
+            padding: 24px;
+        }
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+        header {
+            background: #1d4ed8;
+            color: white;
+            padding: 28px 24px;
+            border-radius: 16px;
+            margin-bottom: 24px;
+        }
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 14px;
+        }
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 0.95rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 10px;
+            transition: background 0.2s ease;
+        }
+        nav a:hover,
+        nav a:focus {
+            background: rgba(255, 255, 255, 0.18);
+        }
+        .content {
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+            padding: 32px;
+        }
+        .content h2,
+        .content h3 {
+            color: #111827;
+        }
+        .content h2 {
+            margin-bottom: 16px;
+            font-size: 1.75rem;
+        }
+        .content p {
+            margin-bottom: 22px;
+            color: #4b5563;
+        }
+        .goals {
+            margin-bottom: 28px;
+            padding-left: 20px;
+        }
+        .goals li {
+            margin-bottom: 10px;
+        }
+        .highlight {
+            display: block;
+            margin-top: 24px;
+            padding: 18px 20px;
+            background: #1f2937;
+            color: white;
+            border-radius: 14px;
+            text-align: center;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>About Us</h1>
+            <nav aria-label="Primary site navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+
+        <main class="content">
+            <section>
+                <h2>Who We Are</h2>
+                <p>We are learners and creators building modern web pages while practicing HTML, styling, and accessible design. Our goal is to create simple, attractive websites that are easy to use for everyone.</p>
+            </section>
+
+            <section>
+                <h3>Our Goals</h3>
+                <ol class="goals">
+                    <li>Master HTML and page structure.</li>
+                    <li>Build real-world projects.</li>
+                    <li>Grow into confident web developers.</li>
+                </ol>
+            </section>
+
+            <p class="highlight">Thank you for visiting. Keep exploring and learning with us!</p>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - My Website</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f6;
+            color: #111827;
+            padding: 24px;
+        }
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+        }
+        header {
+            background: #1d4ed8;
+            color: white;
+            padding: 28px 24px;
+            border-radius: 16px;
+            margin-bottom: 24px;
+        }
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 16px;
+        }
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 0.95rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 14px;
+            border-radius: 10px;
+            transition: background 0.2s ease;
+        }
+        nav a:hover,
+        nav a:focus {
+            background: rgba(255, 255, 255, 0.18);
+        }
+        .gallery-card {
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+            padding: 28px;
+        }
+        .gallery-intro {
+            margin-bottom: 24px;
+        }
+        .gallery-intro h2 {
+            margin-bottom: 12px;
+            font-size: 1.75rem;
+        }
+        .gallery-intro p {
+            color: #4b5563;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+        }
+        .gallery-grid img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 16px;
+            object-fit: cover;
+        }
+        .gallery-grid img:hover {
+            transform: translateY(-4px);
+            transition: transform 0.2s ease;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Gallery</h1>
+            <nav aria-label="Primary site navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+
+        <section class="gallery-card">
+            <div class="gallery-intro">
+                <h2>Our Visual Gallery</h2>
+                <p>Browse through a selection of images from our project collection. Each image shows a different design idea and creative moment.</p>
+            </div>
+            <div class="gallery-grid">
+                <img src="Images/TCV (10).jpg" alt="Example gallery photo" loading="lazy">
+                <img src="Images/TCV (1).jpg" alt="Gallery image" loading="lazy">
+                <img src="Images/TCV (12).jpg" alt="Design sample" loading="lazy">
+            </div>
+        </section>
+    </div>
+</body>
+</html>
